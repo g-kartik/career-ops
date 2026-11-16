@@ -12,15 +12,22 @@
 Backend software engineer with 5+ years of experience leading end-to-end design, development, infrastructure, security, and data performance at product startup Mindkosh AI. Specialized in high-scale Python back-end microservices, distributed asynchronous data ingestion architectures on AWS, query profiling, and automated CI/CD validation standards.
 
 #section("Core Competencies")
-#competencies((
-  "Python & Microservices Architecture",
-  "Distributed Data Pipelines (AWS)",
-  "Query Optimization & PostgreSQL",
-  "Event-Driven Systems (SQS, EventBridge)",
-  "Application Security & Resiliency",
-  "CI/CD Automation & Infrastructure as Code",
-  "API Contracts & Spec-Driven Testing",
-))
+#competency-item(
+  "Backend & Performance",
+  "Python, Django, FastAPI, PostgreSQL, N+1 Query Elimination, OpenAPI 3 / TypeSpec, REST Microservices",
+)
+#competency-item(
+  "Distributed Data Platform",
+  "Asynchronous Ingestion Pipelines, AWS (S3, EventBridge, SQS, Lambda), Celery, Point Cloud Streaming",
+)
+#competency-item(
+  "Cloud & DevOps Automation",
+  "Infrastructure as Code (Pulumi), Multi-Region Deployment, Docker, Multi-Arch DevContainers, CI/CD",
+)
+#competency-item(
+  "Security & System Resiliency",
+  "Two-Stage Token RBAC, Login-CSRF Mitigation, Zero-Downtime Live Schema Migrations (django-test-migrations)",
+)
 
 #section("Work Experience")
 #job(
@@ -51,5 +58,5 @@ Backend software engineer with 5+ years of experience leading end-to-end design,
 
 #section("Skills")
 #skill-item("Languages", "Python, SQL, Bash, UML, TypeSpec")
-#skill-item("Backend & Distributed Systems", "Django, Django REST Framework, FastAPI, Celery, Pytest, Pydantic, PostgreSQL, Redis, OpenAPI, Arazzo")
-#skill-item("Cloud & Infrastructure", "AWS (Lambda, SQS, S3, EventBridge, CloudWatch, Organizations), Azure Blob, GCS, Pulumi IaC, Docker, Docker Compose, DevContainers, Traefik")
+#skill-item("Backend & Frameworks", "Django, Django REST Framework, FastAPI, Celery, Pytest, Pydantic, PostgreSQL, Redis, OpenAPI, Arazzo")
+#skill-item("Cloud & DevOps", "AWS (Lambda, SQS, S3, EventBridge, CloudWatch, Organizations), Azure Blob, GCS, Pulumi IaC, Docker, DevContainers, Traefik")

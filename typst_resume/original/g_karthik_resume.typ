@@ -1,4 +1,4 @@
-#import "template.typ.md": *
+#import "template.typ": *
 
 #let name = "G Karthik Raja"
 #let email = "gkartikraja@gmail.com"
@@ -15,7 +15,10 @@
 )
 
 == Headline
-A backend developer with 5+ years of experience working at a product based startup with end to end ownership of the backend system including its design, development, infrastructure, security, data and performance.
+Backend software engineer with 5+ years of experience leading end-to-end design, development, infrastructure, security, and data performance at product startup Mindkosh AI. Specialized in high-scale Python back-end microservices, distributed asynchronous data ingestion architectures on AWS, query profiling, and automated CI/CD validation standards.
+
+== Core Competencies
+Python and microservices architecture, distributed data pipelines (AWS), query optimization, event-driven systems, application security and resiliency, ci/cd automation and infrastructure as code, api contracts and spec-driven development and testing
 
 == Work Experience
 #work(
